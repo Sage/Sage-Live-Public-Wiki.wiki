@@ -87,4 +87,4 @@ public without sharing class Sage_COR_Job_Trigger_Helper
 **Note: If a Trigger causes an change to the record, the Trigger will likely fire again, there is a governor limit on the number of times a Trigger can fire (Sure this is 5 times) so be selective on what is created/updated/deleted in the Trigger logic**
 
 **Parent Page**
-* [ISV Guide](https://github.com/Sage/S2-Wiki/wiki/ISV-Guide)
+* [ISV Guide](https://github.com/Sage/Sage-Live-Public-Wiki/wiki/ISV-Guide)
