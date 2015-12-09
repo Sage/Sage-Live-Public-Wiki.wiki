@@ -55,4 +55,4 @@ public with sharing class DONOTPACKAGE_WFM
 </pre>
 
 **Parent Page**
-* [ISV Guide](https://github.com/Sage/S2-Wiki/wiki/ISV-Guide)
+* [ISV Guide](https://github.com/Sage/Sage-Live-Public-Wiki/wiki/ISV-Guide)
