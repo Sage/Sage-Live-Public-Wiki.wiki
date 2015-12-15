@@ -1,3 +1,2 @@
 - [APIs] (APIs)
-    - [API Extension Requests] (API-Extension-Requests)
     - [ISV Guide] (ISV-Guide)
