@@ -218,7 +218,8 @@ List&lt;s2cor.Sage_API_Journal_Response_1_0&gt; responses = s2cor.Sage_API_Journ
   </tbody>
 </table>
 
-<table id="postjournals">
+<span id="postjournals" />
+<table>
   <thead>
     <tr>
       <th colspan="3">PostJournals</th>
