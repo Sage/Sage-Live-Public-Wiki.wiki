@@ -218,7 +218,7 @@ List&lt;s2cor.Sage_API_Journal_Response_1_0&gt; responses = s2cor.Sage_API_Journ
   </tbody>
 </table>
 
-<table>
+<table id="postjournals">
   <thead>
     <tr>
       <th colspan="3">PostJournals</th>
@@ -229,6 +229,11 @@ List&lt;s2cor.Sage_API_Journal_Response_1_0&gt; responses = s2cor.Sage_API_Journ
       <td>input</td>
       <td>List&lt;<a href="Sage_API_Reference_1_0">Sage_API_Reference_1_0</a>&gt;</td>
       <td>To post journal instances, a list of references must be provided containing either the ID, Name or UID.</td>
+    </tr>
+<tr>
+      <td>input</td>
+      <td>boolean</td>
+      <td>If you want to post journals in batch mode, set this flag to true.</td>
     </tr>
     <tr>
       <td>output</td>
