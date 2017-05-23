@@ -10,4 +10,4 @@ The APIs are exposed as 'global classes' for the Salesforce-to-Salesforce integr
 
 There is also a set of supporting shared classes and enums:
 
-* [Shared API](Shared API)
+* [Shared-API](Shared-API)
