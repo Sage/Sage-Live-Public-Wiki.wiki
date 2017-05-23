@@ -1,2 +1,2 @@
-- [APIs] (APIs)
-- [ISV Guide] (ISV-Guide)
+- [APIs](APIs)
+- [ISV-Guide](ISV-Guide)
