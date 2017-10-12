@@ -62,7 +62,7 @@ The method accepts two parameters.
 	</tbody>
 </table>
 
-####Example Code
+### Example Code
 
 This example is creating a 'Payments to Suppliers/Vendors' Journal Type.
 
